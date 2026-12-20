@@ -1,0 +1,6 @@
+[
+  { "name": "1-title.jpg",   "query": "?shot=title&seed=1",   "view": "title card over Gull's Rest at golden hour" },
+  { "name": "2-chase.jpg",   "query": "?shot=chase&seed=1",   "view": "chase view: Kestrel K-2, glowing ring ahead, HUD and island terrain" },
+  { "name": "3-cockpit.jpg", "query": "?shot=cockpit&seed=1", "view": "cockpit view: lit instrument panel, spinning prop, ring 4 ahead" },
+  { "name": "4-landing.jpg", "query": "?shot=landing&seed=1", "view": "final approach: runway 02 at Gull's Rest, FINAL panel, on glidepath" }
+]
